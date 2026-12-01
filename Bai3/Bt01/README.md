@@ -1,4 +1,4 @@
-# Bài 3 – Bài tập 1: Ứng dụng xác nhận thao tác
+#  Bài tập 1: Ứng dụng xác nhận thao tác
 
 ## 1. Thông tin bài tập
 
