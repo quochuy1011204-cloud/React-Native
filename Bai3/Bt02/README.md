@@ -1,4 +1,4 @@
-# BÀI 3 – BÀI TẬP 2: Ứng dụng sao chép văn bản
+#  BÀI TẬP 2: Ứng dụng sao chép văn bản
 
 ## 1. Giới thiệu
 Xây dựng ứng dụng Clipboard bằng React Native, cho phép người dùng nhập, sao chép, dán và xóa nội dung văn bản.
