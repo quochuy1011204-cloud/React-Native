@@ -40,18 +40,10 @@ https://snack.expo.dev/@baidau/clipboardapp
 
 
 ### Chức năng xóa nội dung
-Chèn ảnh minh chứng tại đây.
+<img width="314" height="490" alt="image" src="https://github.com/user-attachments/assets/a25e0244-fd96-41ef-bfb5-1814051509c6" />
 
-### Kiểm tra khi chưa nhập văn bản
-Chèn ảnh thông báo khi chưa nhập nội dung tại đây.
 
-## 6. Cấu trúc thư mục
 
-```text
-Bt02/
-├── App.js
-└── README.md
-```
 
-## 7. Kết luận
+## 6. Kết luận
 Đã xây dựng ứng dụng Clipboard với đầy đủ các chức năng theo yêu cầu bài tập. Ứng dụng giúp người dùng thao tác với văn bản thuận tiện thông qua các chức năng sao chép, dán và xóa.
