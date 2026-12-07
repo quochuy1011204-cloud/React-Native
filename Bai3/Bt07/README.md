@@ -50,7 +50,7 @@ GPSApp/
 5. Nhấn Bắt đầu hành trình để theo dõi.
 6. Nhấn Dừng hành trình để kết thúc và lưu lịch sử.
 7. Sử dụng chức năng Sao chép hoặc Xóa trong phần lịch sử.
-8.link chạy ứng dụng
+8. .link chạy ứng dụng
 https://snack.expo.dev/@baidau/gpsapp
 ## 6. Giao diện ứng dụng
 
