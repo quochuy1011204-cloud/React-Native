@@ -44,18 +44,18 @@ Bt02/
 ## 6. Giao diện ứng dụng
 
 ### Màn hình chính
-<img width="333" height="692" alt="image" src="https://github.com/user-attachments/assets/e6c86cfe-1ea3-44b4-b893-2fc98d8d3f99" />
+<img width="308" height="616" alt="image" src="https://github.com/user-attachments/assets/80c88557-0370-4cae-a222-c675c0709b2c" />
+
 
 
 ### Thêm ghi chú
-<img width="301" height="398" alt="image" src="https://github.com/user-attachments/assets/8bd51bbd-b249-4b71-b9d5-a92410071d1f" />
+<img width="327" height="603" alt="image" src="https://github.com/user-attachments/assets/1026248d-aca7-4fe3-a659-6755cdf90a3c" />
 
 
 ### Chỉnh sửa ghi chú
-<img width="279" height="422" alt="image" src="https://github.com/user-attachments/assets/2b30d88e-8113-4af4-8492-fa58517282a7" />
-
+<img width="365" height="428" alt="image" src="https://github.com/user-attachments/assets/0dfe3015-7ea5-4010-8eb7-bf8c49411865" />
 
 ### Xóa ghi chú
-<img width="297" height="320" alt="image" src="https://github.com/user-attachments/assets/13d1179b-519a-480c-afc4-349991eaa7c4" /
+<img width="299" height="249" alt="image" src="https://github.com/user-attachments/assets/de046cb1-8852-40d2-9692-263ee9d7817b" />
 
 
