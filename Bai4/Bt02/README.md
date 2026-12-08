@@ -43,20 +43,23 @@ Bt02/
 
 ## 6. Giao diện ứng dụng
 
-### Màn hình chính
-"<img width="308" height="616" alt="image" src="https://github.com/user-attachments/assets/80c88557-0370-4cae-a222-c675c0709b2c" />
 
+### 6. Giao diện ứng dụng
 
+#### Màn hình chính
 
+<img width="308" height="616" alt="Màn hình chính" src="https://github.com/user-attachments/assets/80c88557-0370-4cae-a222-c675c0709b2c" />
 
-### Thêm ghi chú
+#### Thêm ghi chú
 
 <img width="327" height="603" alt="Thêm ghi chú" src="https://github.com/user-attachments/assets/1026248d-aca7-4fe3-a659-6755cdf90a3c" />
 
-### Chỉnh sửa ghi chú
-<img width="365" height="428" alt="image" src="https://github.com/user-attachments/assets/0dfe3015-7ea5-4010-8eb7-bf8c49411865" />
+#### Chỉnh sửa ghi chú
 
-### Xóa ghi chú
-<img width="299" height="249" alt="image" src="https://github.com/user-attachments/assets/de046cb1-8852-40d2-9692-263ee9d7817b" />
+<img width="365" height="428" alt="Chỉnh sửa ghi chú" src="https://github.com/user-attachments/assets/0dfe3015-7ea5-4010-8eb7-bf8c49411865" />
+
+#### Xóa ghi chú
+
+<img width="299" height="249" alt="Xóa ghi chú" src="https://github.com/user-attachments/assets/de046cb1-8852-40d2-9692-263ee9d7817b" />
 
 
